@@ -1,0 +1,14 @@
+{
+  "name": "starter-docker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Dockerfile app for Dmaap: a page, a JSON route and a health check.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
